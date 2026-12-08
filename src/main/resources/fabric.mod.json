@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "rustak",
+  "version": "${version}",
+  "name": "Rust AK",
+  "description": "Автомат АК-47 в стиле Rust: хитскан, магазин на 30, отдача, перезарядка на R.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.rustak.RustAk"],
+    "client": ["com.example.rustak.RustAkClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "item.rustak.ak47": "АК-47",
+  "item.rustak.rifle_ammo": "Патроны 5.56",
+  "key.rustak.reload": "Перезарядка оружия",
+  "key.category.rustak.main": "Rust AK",
+  "message.rustak.ammo": "Патроны: %s / %s",
+  "message.rustak.empty": "Магазин пуст — нажми R",
+  "message.rustak.reloading": "Перезарядка...",
+  "message.rustak.no_ammo": "Нет патронов в инвентаре"
+}

@@ -1,0 +1,10 @@
+{
+  "item.rustak.ak47": "AK-47",
+  "item.rustak.rifle_ammo": "5.56 Rifle Ammo",
+  "key.rustak.reload": "Reload weapon",
+  "key.category.rustak.main": "Rust AK",
+  "message.rustak.ammo": "Ammo: %s / %s",
+  "message.rustak.empty": "Magazine empty - press R",
+  "message.rustak.reloading": "Reloading...",
+  "message.rustak.no_ammo": "No ammo in inventory"
+}
